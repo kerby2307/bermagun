@@ -1,0 +1,23 @@
+body {
+    text-align: center;
+    margin-top: 50px;
+    font-style: bold;
+}
+button {
+    text-align: center;
+    background-color: black;
+    font-size: medium;
+    padding: 10px20px;
+    text-decoration-color: antiquewhite;
+    text-emphasis-color: antiquewhite;
+    -webkit-text-stroke-color: antiquewhite;
+    color: antiquewhite;
+    
+}
+button:hover {
+    background-color: dimgray;
+}
+message {
+    display: none;
+    font-size: 100px;
+}
